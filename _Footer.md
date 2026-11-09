@@ -18,7 +18,7 @@ Puedes consultar el texto completo en el archivo [LICENSE](./LICENSE) o en
 [http://www.apache.org/licenses/LICENSE-2.0](http://www.apache.org/licenses/LICENSE-2.0).
 
 La autoría y prioridad temporal de esta idea quedan acreditadas mediante su registro en GitHub  
-y en la plataforma SafeCreative con el código de registro **[añade aquí tu número de registro cuando lo tengas]**.
+y en la plataforma SafeCreative con el código de registro **[x̌xxxxxxxx]**.
 
 El contenido documental, imágenes y archivos PDF están bajo licencia  
 **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**
@@ -52,7 +52,7 @@ El contenido documental, imágenes y archivos PDF están bajo licencia
 - ❌ **Cualquier forma de investigación** sin autorización expresa
 
 #### 🏫 Prohibición de Uso Académico
-- ❌ **Universidades** (incluyendo expresamente la UPV)
+- ❌ **Universidades**
 - ❌ **Centros de investigación**
 - ❌ **Instituciones educativas** de cualquier nivel
 - ❌ **Programas de posgrado** o formación continua
